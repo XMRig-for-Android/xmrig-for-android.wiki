@@ -25,7 +25,8 @@ XMRig for Android provides rich user interface for command line XMRig miner. XMR
 * Android 10+ (Q)
 
 #### Monero Wallet
-Quick tutrial how to install wallet on PC/Mobile and how to get the wallet address
+Quick tutorial how to install wallet on PC/Mobile and how to get the wallet address
+[MyMonero](https://mymonero.com/) is the easiest solution for desktop, mobile & web wallet.
 
 #### Android
 React Native requires minimal version of Android 10 (Q) to work with native modules. Sorry but this limitation is permanent.
@@ -81,3 +82,15 @@ More details explain about advanced mode.
 * Select the XMRig fork (original or moneroocean), what is the difference...
 * This is direct edit of config.json.
 
+## Advance Topics
+
+### Algo Switching
+Ability to switch PoW algorithms (algo) improves profitability since you can mine the most profitable coin at any given moment of time and get more mining profits in XMR on mining pool.
+
+> Currently MoneroOcean support algo switching using the XMRig MoneroOcean fork (Must be selected in Configuration profile).
+
+#### How its works?
+* The miner should report array of compatible algorithms ("algo" key).
+* The Miner should report set of hashrates for each algorithm ("algo-perf" key).
+
+After that pool will know that it can supply this miner jobs from this array of algorithms making sure that coin with that algo is the most profitable at this given moment of time (hashrate in algo-perf for that algo multiplied by current profitability of coin algo should be maximal).
