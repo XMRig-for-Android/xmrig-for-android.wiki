@@ -39,19 +39,45 @@ Another option is installing the APK using developer tools like ADB. The APKs ca
 
 Our GitHub contains the latest version because its releases automatically by our CI, from here we deploy the assets to Google Play or any other source.
 
-### Quick Overview
+## Quick Overview
 
-#### Miner Screen
+### Miner Screen
 
-##### Dashboard Tab
-Explain about the stats, charts
+#### Dashboard Tab
+* Explain about the stats, charts.
+* Explain how to star mining - select the configuration profile from the dropbox and click "Start" and "Stop"
 
-##### Log Tab
+#### Log Tab
 Explain about the log tab, its an direct output of XMRig process. 
 
-#### Settings Screen
+### Settings Screen
 
-##### Configurations Tab
+#### Configurations Tab
 * Configurations list docs
 * Add Configuration modal docs
 More about configuration in configurations section
+
+## Configurations 
+Exmplan that there is 2 types of configs, few words about each type
+
+### Simple Mode
+More details explain about simple mode
+
+### General Section
+* Select the XMRig fork (original or moneroocean), what is the difference...
+
+### Pool Section
+* Explain what is mining pool.
+* Explain how to use the presets or fill the pool details manually
+
+### CPU Section
+* The CPU section is for advance users, this section already contains the default settings.
+
+### Algorithms Section
+* Option to enable/disable algos. Sometime, some devices can stuck on some algos or some algos are too heavy for the device. here you can disable or enable specific algorithms without mess with config.json. his section already contains the default settings.
+
+### Advanced Mode
+More details explain about advanced mode.
+* Select the XMRig fork (original or moneroocean), what is the difference...
+* This is direct edit of config.json.
+
