@@ -37,4 +37,21 @@ https://play.google.com/store/apps/details?id=com.xmrigforandroid
 
 Another option is installing the APK using developer tools like ADB. The APKs can be downloads from Releases page in our[GitHub](https://github.com/XMRig-for-Android/xmrig-for-android/releases).
 
-Our GitHub contains the latest version because its releases automatically by our CI, from here we deploy the assets to Google Play or any other source. 
+Our GitHub contains the latest version because its releases automatically by our CI, from here we deploy the assets to Google Play or any other source.
+
+### Quick Overview
+
+#### Miner Screen
+
+##### Dashboard Tab
+Explain about the stats, charts
+
+##### Log Tab
+Explain about the log tab, its an direct output of XMRig process. 
+
+#### Settings Screen
+
+##### Configurations Tab
+* Configurations list docs
+* Add Configuration modal docs
+More about configuration in configurations section
