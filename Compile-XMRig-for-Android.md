@@ -34,3 +34,14 @@ If the build completed successfully, run the install to copy the binaries to the
 ```
 make install
 ```
+
+## Build XMRig for Android App
+Goto project root directory and install node modules
+```
+yarn install
+```
+
+Run Android Emulator
+```
+npx react-native run-android
+```
