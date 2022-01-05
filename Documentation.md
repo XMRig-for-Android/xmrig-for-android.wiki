@@ -3,74 +3,74 @@
 
 > **Audience:** All XMRig for Android users
 >
-> **Content Summary:** This page introduces all users to XMRig for Android, broadly describing XMRig for Android's configuration options, setting up pools, algorithms customization, statistics, troubleshooting & etc.
+> **Content Summary:** This page introduces all users to XMRig for Android, broadly describing XMRig for Android's configuration options, setting up pools, algorithms customization, statistics, troubleshooting &, etc.
 >
 > Use the menu on the right to navigate to tutorials and detailed discussions of major features and concepts.
 
 ## About
-XMRig for Android act as User Interface & Management application for XMRig. To understand how the mining works please read [XMRig's Documentation](https://xmrig.com/docs/miner)
+XMRig for Android acts as a User Interface & Management application for XMRig. To understand how the mining process works, please read [XMRig's Documentation](https://xmrig.com/docs/miner)
 
 ### About: XMRig
-XMRig is a high performance, open source, cross platform RandomX, KawPow, CryptoNight and AstroBWT unified CPU/GPU miner and RandomX benchmark. Available for Windows, Linux, macOS and FreeBSD.
+XMRig is a high-performance, open-source, cross-platform RandomX, KawPow, CryptoNight, and AstroBWT unified CPU/GPU miner and RandomX benchmark. Available for Windows, Linux, macOS, and FreeBSD.
 
 https://github.com/xmrig/xmrig
 
 ### About: XMRig for Android
-XMRig for Android provides rich user interface for command line XMRig miner. XMRig for Android makes complicated miner configurations accessible for beginner users while provides advanced mode for pro users. XMRig for Android manage unlimited number of separated  configuration profiles, XMRig forks (original & monerocean fork), benchmark results & set of enabled/disabled algorithms.
+XMRig for Android provides a rich user interface for command-line XMRig miners. XMRig for Android makes complex miner configurations accessible for beginner users while also providing an advanced mode for pro users. XMRig for Android manages an unlimited number of separated configuration profiles, XMRig forks (original & MoneroOcean fork), benchmark results & a set of enabled/disabled algorithms.
 
 ## How to start
 
-### Prerequisite
+### Prerequisites
 * Monero Wallet
 * Android 10+ (Q)
 
 #### Monero Wallet
-Quick tutorial how to install wallet on PC/Mobile and how to get the wallet address
-[MyMonero](https://mymonero.com/) is the easiest solution for desktop, mobile & web wallet.
+A quick tutorial on how to install the wallet on PC/Mobile and how to get a wallet address
+[MyMonero](https://mymonero.com/) is the easiest solution for desktop, mobile & web wallets.
 
 #### Android
-React Native requires minimal version of Android 10 (Q) to work with native modules. Sorry but this limitation is permanent.
+React Native requires a minimal version of Android 10 (Q) to work with native modules. This is a permanent limitation. 
 
 ### Install XMRig for Android
-There are few ways to install XMRig for Android, the most easy way is using Google Play.
+There are a few ways to install XMRig for Android, the easiest is using Google Play.
 
-https://play.google.com/store/apps/details?id=com.xmrigforandroid
+- [XMRig for Android](https://play.google.com/store/apps/details?id=com.xmrigforandroid)
 
-Another option is installing the APK using developer tools like ADB. The APKs can be downloads from Releases page in our[GitHub](https://github.com/XMRig-for-Android/xmrig-for-android/releases).
+- Installing the APK using developer tools like ADB. The APKs can be downloaded from the Releases page in our [GitHub](https://github.com/XMRig-for-Android/xmrig-for-android/releases).
 
-Our GitHub contains the latest version because its releases automatically by our CI, from here we deploy the assets to Google Play or any other source.
+Our GitHub contains the latest version as it's released automatically by our CI, assets are then deployed to Google Play and other sources.
 
 ## Quick Overview
 
-### Miner Screen
+### Miner Tab
 
-#### Dashboard Tab
-* Explain about the stats, charts.
-* Explain how to star mining - select the configuration profile from the dropbox and click "Start" and "Stop"
+#### Miner SubTab (Dashboard)
+* Displays statistics, charts, algo, live hashrate, and job details. 
+* Start and stop mining buttons- enabled after configuration profile has been set up from the dropbox menu.
 
 #### Log Tab
-Explain about the log tab, its an direct output of XMRig process. 
+* Real-time activity output displaying XMRig processes running. 
 
-### Settings Screen
+### Settings Tab
 
-#### Configurations Tab
+#### Configurations SubTab
 * Configurations list docs
 * Add Configuration modal docs
 More about configuration in configurations section
 
 ## Configurations 
-Exmplan that there is 2 types of configs, few words about each type
+Configuration is easy with two options available, Simple and Advanced.
 
 ### Simple Mode
-More details explain about simple mode
-
+Simple mode allows for a quick start requiring inserting your desired values in the fields below.
 ### General Section
-* Select the XMRig fork (original or moneroocean), what is the difference...
+* Select the XMRig fork (original or MoneroOcean). We recommend MoneroOcean--
 
 ### Pool Section
-* Explain what is mining pool.
-* Explain how to use the presets or fill the pool details manually
+A pool is the collective strength of resources from miners who share their processing power over a network to split the reward equally, according to the amount of work they contributed to the probability of finding a block.
 
+We've included pooling preset options for users to select from along with their fees, payout, and reward method. 
++++++++++++++++
 ### CPU Section
 * The CPU section is for advance users, this section already contains the default settings.
 
@@ -79,7 +79,7 @@ More details explain about simple mode
 
 ### Advanced Mode
 More details explain about advanced mode.
-* Select the XMRig fork (original or moneroocean), what is the difference...
+* Select the XMRig fork (original or MoneroOcean), what is the difference...
 * This is direct edit of config.json.
 
 ## Advance Topics
