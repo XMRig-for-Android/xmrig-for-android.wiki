@@ -94,3 +94,11 @@ Ability to switch PoW algorithms (algo) improves profitability since you can min
 * The Miner should report set of hashrates for each algorithm ("algo-perf" key).
 
 After that pool will know that it can supply this miner jobs from this array of algorithms making sure that coin with that algo is the most profitable at this given moment of time (hashrate in algo-perf for that algo multiplied by current profitability of coin algo should be maximal).
+
+### P2Pool
+
+#### What is P2Pool?
+Describe p2pool
+
+#### How to use P2P with XMRig for Android
+Describe 
