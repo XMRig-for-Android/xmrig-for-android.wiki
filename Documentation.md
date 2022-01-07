@@ -101,4 +101,5 @@ After that pool will know that it can supply this miner jobs from this array of 
 Describe p2pool
 
 #### How to use P2P with XMRig for Android
-Describe 
+[Mining Monero with Decentralized P2Pool on an Android device using XMRig-for-Android](https://www.youtube.com/watch?v=8L2-HvnJ6MU) - Video by @CryptoGrampy
+
