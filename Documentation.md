@@ -91,7 +91,7 @@ Ability to switch PoW algorithms (algo) improves profitability since you can min
 
 > Currently MoneroOcean support algo switching using the XMRig MoneroOcean fork (Must be selected in Configuration profile).
 
-#### How its works?
+#### How it works?
 * The miner should report array of compatible algorithms ("algo" key).
 * The Miner should report set of hashrates for each algorithm ("algo-perf" key).
 
