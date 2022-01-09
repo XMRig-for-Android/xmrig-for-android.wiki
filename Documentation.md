@@ -69,20 +69,22 @@ Simple mode allows for a quick start requiring inserting your desired values in 
 ### Pool Section
 A pool is the collective strength of resources from miners who share their processing power over a network to split the reward equally, according to the amount of work they contributed to the probability of finding a block.
 
-We've included pooling preset options for users to select from along with their fees, payout, and reward method. 
-+++++++++++++++
+We've included preset pool options for users to pick from displaying fees, payout, and reward methods. 
+
 ### CPU Section
-* The CPU section is for advance users, this section already contains the default settings.
+* The CPU section is for advanced users, this section already contains the default settings.
 
 ### Algorithms Section
-* Option to enable/disable algos. Sometime, some devices can stuck on some algos or some algos are too heavy for the device. here you can disable or enable specific algorithms without mess with config.json. his section already contains the default settings.
+* Option to enable/disable algos, you can disable or enable specific algorithms without the use of a config.json. Devices can get get stuck on some algos or algos may be too heavy for some device to process. This section already contains the default settings.
 
 ### Advanced Mode
-More details explain about advanced mode.
-* Select the XMRig fork (original or MoneroOcean), what is the difference...
-* This is direct edit of config.json.
 
-## Advance Topics
+Advanced mode is focused towards pro users wanting to make detailed modifications to their configuration. 
+* Select your XMRig fork (original or MoneroOcean). We recommend MoneroOcean as auto algo-switching pool is used by default, this allows for mining the most profitable coin according to your hardware.
+
+* Edit the config.json file from here.
+
+## Advanced Topics
 
 ### Algo Switching
 Ability to switch PoW algorithms (algo) improves profitability since you can mine the most profitable coin at any given moment of time and get more mining profits in XMR on mining pool.
@@ -93,12 +95,12 @@ Ability to switch PoW algorithms (algo) improves profitability since you can min
 * The miner should report array of compatible algorithms ("algo" key).
 * The Miner should report set of hashrates for each algorithm ("algo-perf" key).
 
-After that pool will know that it can supply this miner jobs from this array of algorithms making sure that coin with that algo is the most profitable at this given moment of time (hashrate in algo-perf for that algo multiplied by current profitability of coin algo should be maximal).
+After that, the pool will know that it can supply this miner jobs from this array of algorithms making sure which coin with that algo is the most profitable at this given moment of time (hashrate in algo-perf for that algo multiplied by current profitability of coin algo should be maximal).
 
 ### P2Pool
 
 #### What is P2Pool?
-Describe p2pool
+P2Pool is a new way of mining Monero which allows miners to receive the frequent payouts offered by pools without needing to trust a centralized pool. P2Pool is a Peer-To-Peer mining pool that gives miners full control over their Monero node and what it mines.
 
 #### How to use P2P with XMRig for Android
 [Mining Monero with Decentralized P2Pool on an Android device using XMRig-for-Android](https://www.youtube.com/watch?v=8L2-HvnJ6MU) - Video by @CryptoGrampy
