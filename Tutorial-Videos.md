@@ -7,14 +7,13 @@ Mining Monero with Decentralized P2Pool on an Android device using XMRig for And
 
 Cryptocurrency Mining On Android | Is Mining On Android Profitable ?
 
-[![Cryptocurrency Mining On Android | Is Mining On Android Profitable ?](https://img.youtube.com/vi/HdagRYyjtXQ/0.jpg)](https://www.youtube.com/embed/HdagRYyjtXQ?start=371)
+[![Cryptocurrency Mining On Android | Is Mining On Android Profitable ?](https://img.youtube.com/vi/HdagRYyjtXQ/0.jpg)](https://www.youtube.com/watch?v=HdagRYyjtXQ?start=371)
 
 ***
 
-How to install xmrig on Android | Mine Crypto Currency On Android phone | step by step Guide
+How To Mine Monero On Android with XMRig App : EASY MODE
 
-[![How to install xmrig on Android | Mine Crypto Currency On Android phone | step by step Guide
-](https://img.youtube.com/vi/dFcfZTHlumw/0.jpg)](https://www.youtube.com/embed/dFcfZTHlumw)
+[![How To Mine Monero On Android with XMRig App : EASY MODE](https://img.youtube.com/vi/sdsaVJcxVKs/0.jpg)](https://www.youtube.com/watch?v=sdsaVJcxVKs)
 
 
 
