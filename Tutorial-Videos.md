@@ -17,4 +17,8 @@ How To Mine Monero On Android with XMRig App : EASY MODE
 
 
 
+## Other videos
 
+XMrig for Android on Tiktok
+
+[![XMrig for Android on Tiktok](https://lf16-tiktok-web.ttwstatic.com/obj/tiktok-web-common-sg/mtact/static/images/logo_144c91a.png)](https://www.tiktok.com/@shorttubechannel/video/7062652059044089093?is_from_webapp=1&sender_device=pc&web_id=7041099571732579841)
