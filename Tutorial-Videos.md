@@ -20,7 +20,14 @@ How To Mine Monero On Android with XMRig App : EASY MODE
 
 Monero mining on a smartphone (XMRig for Android) CursedMining
 
-[![How To Mine Monero On Android with XMRig App : EASY MODE](https://img.youtube.com/vi/Oco_3rGVaQo/0.jpg)](https://www.youtube.com/watch?v=Oco_3rGVaQo)
+[![Monero mining on a smartphone (XMRig for Android) CursedMining](https://img.youtube.com/vi/Oco_3rGVaQo/0.jpg)](https://www.youtube.com/watch?v=Oco_3rGVaQo)
+
+
+*** 
+
+MINE ANY CRYPTO CURRENCY ON AN ANDROID WITH XMRIG FOR ANDROID: TUTORIAL
+
+[![MINE ANY CRYPTO CURRENCY ON AN ANDROID WITH XMRIG FOR ANDROID: TUTORIAL](https://img.youtube.com/vi/2jPKVgA35lk/0.jpg)](https://www.youtube.com/watch?v=2jPKVgA35lk)
 
 
 ## Other videos
