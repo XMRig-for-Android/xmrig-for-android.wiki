@@ -30,6 +30,14 @@ MINE ANY CRYPTO CURRENCY ON AN ANDROID WITH XMRIG FOR ANDROID: TUTORIAL
 [![MINE ANY CRYPTO CURRENCY ON AN ANDROID WITH XMRIG FOR ANDROID: TUTORIAL](https://img.youtube.com/vi/2jPKVgA35lk/0.jpg)](https://www.youtube.com/watch?v=2jPKVgA35lk)
 
 
+*** 
+
+How To Mine Monero XMR On Your Android Phone! Step By Step Guide.
+
+[![How To Mine Monero XMR On Your Android Phone! Step By Step Guide.
+](https://img.youtube.com/vi/47Ve_pojJ28/0.jpg)](https://www.youtube.com/watch?v=47Ve_pojJ28)
+
+
 ## Other videos
 
 XMrig for Android on Tiktok
